@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#26313F">
+<title>投稿前チェック | ダウンロード</title>
+<link rel="icon" href="assets/icon.png">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFF6E9;color:#26313F;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Segoe UI",sans-serif}
+header{background:#26313F;color:#FFF6E9;text-align:center;padding:44px 20px 36px}
+header img{width:88px;height:88px;border-radius:20px;display:block;margin:auto}
+h1{font-size:28px;line-height:1.3;margin:16px 0 8px}
+header p{margin:0}
+main{max-width:900px;margin:28px auto;padding:0 20px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:#fff;border:1px solid #E6D8C3;border-radius:18px;padding:24px}
+.box+.box,.cards+.box{margin-top:24px}.cards .box{margin:0}
+.card{text-align:center}
+h2{font-size:21px;margin:0 0 8px;line-height:1.4}h3{font-size:17px;margin:22px 0 6px}
+.version,.info{font-size:14px;color:#5B6470}
+.qr{display:block;width:180px;height:180px;margin:16px auto}
+.btn{display:block;max-width:300px;margin:14px auto;padding:14px 12px;border-radius:12px;background:#C62B23;color:#fff;font-weight:700;text-decoration:none}
+.soon{background:#E6E3DE;color:#4A525C}
+a{color:#B3241D;text-underline-offset:3px}a:focus-visible{outline:3px solid #2F5BEA;outline-offset:3px}
+ol,ul{padding-left:24px;margin:8px 0}li{margin:4px 0}
+.help{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px}
+.help img{width:100%;max-width:220px;border-radius:14px;display:block}
+.help h3{margin-top:0}
+.hash{overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace;background:#FFF6E9;border-radius:8px;padding:12px;margin:6px 0}
+footer{text-align:center;padding:4px 20px 40px;font-size:14px}
+@media(max-width:640px){.cards,.help{grid-template-columns:1fr}.box{padding:20px 18px}}
+</style>
+</head>
+<body>
+<header>
+<img src="assets/icon.png" alt="投稿前チェックのアイコン">
+<h1>投稿前チェック</h1>
+<p>写真をSNSに載せる前に、<br>同意・年齢・掲載許可を確かめて<br>記録するアプリ</p>
+</header>
+<main>
+<section class="cards">
+<article class="box card">
+<h2>Android版</h2>
+<div class="version">v0.5.2</div>
+<a href="https://github.com/ShigeakiRacing/post-check-download/releases/latest/download/post-check.apk" aria-label="Android版のAPKをダウンロード"><img class="qr" src="assets/android-qr.svg" alt="APKダウンロード用のQRコード"></a>
+<a class="btn" href="https://github.com/ShigeakiRacing/post-check-download/releases/latest/download/post-check.apk">APKをダウンロード</a>
+<p class="info">Google Play以外からの配布です。<br><a href="#install">インストールの手順と、表示される画面について</a></p>
+</article>
+<article class="box card">
+<h2>iPhone版</h2>
+<div class="version">準備中</div>
+<p>App Storeでの公開を準備しています。<br>公開後、ここに入手先を載せます。</p>
+<span class="btn soon">準備中</span>
+</article>
+</section>
+
+<section class="box">
+<h2>できること</h2>
+<ul>
+<li>写真ごとに、同意・年齢・掲載許可を1つずつ確認する</li>
+<li>ほかの人が写っているときは、本人に答えて署名してもらう</li>
+<li>承諾をもらえない人や、写り込んだ物を隠す</li>
+<li>確認IDを写真の隅に付ける</li>
+<li>後から、IDや画像で記録を探す。控えをPDFで渡す</li>
+</ul>
+</section>
+
+<section class="box">
+<h2>ご利用にあたって</h2>
+<ul>
+<li>確認の操作を記録するアプリです。年齢や同意が本当であること、SNSの規約に合っていることを、証明・保証するものではありません。</li>
+<li>Xの公式アプリではなく、X社とは関係ありません。</li>
+<li>撮影時に18歳未満だった人が写る写真は扱えません。</li>
+<li>写真と記録は端末の中だけで扱い、開発者には送られません。<a href="privacy.html">プライバシーについて</a></li>
+</ul>
+</section>
+
+<section class="box" id="install">
+<h2>Android版のインストールと、表示される画面について</h2>
+<div class="help">
+<div><a href="assets/play-protect.png"><img src="assets/play-protect.png" alt="Google Play プロテクトがアプリのスキャンをすすめる画面" loading="lazy"></a>
+<p class="info">実際の画面の例です。押すと拡大できます。アイコンは、開発中のものです。</p></div>
+<div>
+<h3>この画面は何ですか？</h3>
+<p>Android版はGoogle Playを通さず、GitHub ReleasesからAPKファイルを直接配っています。そのため、Google Play プロテクトが確認や警告の画面を出すことがあります。</p>
+<p>図の例は「まだスキャンしたことのないアプリ」という案内です。これだけで危険とは言えませんが、安全が保証されたことにもなりません。</p>
+</div>
+</div>
+<h3>インストールの手順</h3>
+<ol>
+<li>このページの「APKをダウンロード」から入手する</li>
+<li>ファイルを開く。提供元の許可を求められたら、使っているブラウザやファイルアプリだけに許可する</li>
+<li>スキャンをすすめられたら「アプリをスキャン」を押し、結果を見る</li>
+<li>警告が出たら、内容と入手先を確かめる。判断に迷うときは、インストールしない</li>
+</ol>
+<p><strong>重要：</strong>Google Play プロテクトをオフにする必要はありません。危険なアプリと判定されたときは、インストールしないでください。</p>
+<h3>v0.5.2 のAPKのSHA-256</h3>
+<p class="hash">EAA1696560128B00CB715E29D1A033DA1CB028DE6116069ED52B17EED2BE5F1B</p>
+<h3>署名証明書のSHA-256</h3>
+<p class="hash">CF7C6195131482A33BD9E8019725F08811E72F9CBABE8F100A9CAE8B9C4D73E4</p>
+<p class="info">ダウンロードしたファイルが、配布元のものと同じか確かめるための値です。値が同じでも、アプリの安全性を保証するものではありません。</p>
+<p><a href="https://support.google.com/googleplay/answer/2812853?hl=ja" target="_blank" rel="noopener noreferrer">Google Play プロテクトの公式説明</a></p>
+</section>
+</main>
+<footer>投稿前チェック　<a href="privacy.html">プライバシー</a>　<a href="https://github.com/ShigeakiRacing/post-check-download/issues">お問い合わせ</a></footer>
+</body>
+</html>
